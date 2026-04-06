@@ -1,0 +1,42 @@
+# =========================
+# Frontend (Node.js / React)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# =========================
+# Backend (Python / Flask)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+.env
+
+# =========================
+# App Specific (Videos / Logs)
+# =========================
+# Ignore all uploaded and processed temporary video files
+backend/temp/
+backend/backend/temp/
+
+# Ignore FFmpeg and backend execution logs
+*.log
+ffmpeg_command.log
+ffmpeg_run.log
+
+# =========================
+# OS / System Files
+# =========================
+.DS_Store
+Thumbs.db
+
+
